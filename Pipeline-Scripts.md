@@ -167,30 +167,7 @@ _**HPC output:**_ The script reads all the output files (per farm) that are rele
 
 ***
 
-# 6.phylogeny_analysis.R
-
-### Description
-This script includes network analysis in genus and family level (connections between different families or genus).
-
-### Input
-`output/core_ASV_30.csv`: The file contains the abundance data for the ASVs that appeared in at list 30%.
-
-`output/ASV_full_taxa.csv`: The file contains the phylogenetic classification of each microbial element sampled.
-
-### Output
-`output/figures/edge_weight_dist_genus.png`: A plot showing the distribution of the edge weights in genus level.
-
-`output/figures/local_clustering_coefficient_genus_network.png`: A plot showing the distribution of the local clustering coefficient of a node (genus) in each layer.
-
-`output/figures/local_clustering_coefficient_obs_vs_shff_genus.png`: A plot showing the distribution of the local clustering coefficient of a node (genus) in each layer, a comparison between observed (mean) and shuffled networks (mean).
-
-`output/figures/local_clustering_coefficient_in_farms_genus.png`: A plot showing the local clustering coefficient of nodes in each layer, but only for nodes that occur in all layers .
-
-`output/figures/local_clust_coeff_density_obs_vs_shff_genus.png`: A plot showing the density of the local clustering coefficient in each layer, a comparison between observed and shuffled networks.
-
-***
-
-# 7.modularity_analysis.R
+# 6.modularity_analysis.R
 
 ### Description
 This script performs an Infomap analysis on the observed microbiome network and analysis the results. In this scripts informal tool is used to find the modules available in the multilayer network. The multilayer network is build twice, once using a Jaccard values as interlayer edges, and the second using Unifrac values for interlayer edges.
@@ -205,7 +182,7 @@ This script performs an Infomap analysis on the observed microbiome network and 
 
 ***
 
-# 8. shuffle_microbe_distribution.r
+# 7. shuffle_microbe_distribution.r
 
 ### Description
 The script shuffles the data in several resolutions in order to compare them to the observed data. Currently the data is shuffled 500 times.
@@ -218,7 +195,7 @@ The script shuffles the data in several resolutions in order to compare them to 
 
 ***
 
-# 9.node_level_analysis.R
+# 8.node_level_analysis.R
 
 ### Description
 This script includes analysis of clustering coefficients and partner fidelity of each ASV in the network
@@ -260,7 +237,7 @@ _**net_id**_: A numeric argument given when calling the script (via HPC job), re
 
 ***
 
-# 11.modularity_analysis_shuffled.R
+# 10.modularity_analysis_shuffled.R
 
 ## Description
 
@@ -276,7 +253,7 @@ This script reads the results of the modularity analysis that was done on the sh
 
 ***
 
-# 12.cow_genetic_net.r
+# 11.cow_genetic_net.r
 
 ### Description
 This script is necessary for the cows' genetic similarity analysis. 
@@ -294,7 +271,7 @@ It is preparing the list of cows to be included in the analysis (cows that has b
 
 ***
 
-# 13.different_filtration_levels_analysis.R
+# 12.different_filtration_levels_analysis.R
 
 ### Description
 This script includes exploratory analysis in different filtration levels: 20%, 10%, 5%.
