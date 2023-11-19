@@ -195,7 +195,24 @@ The script shuffles the data in several resolutions in order to compare them to 
 
 ***
 
-# 8.node_level_analysis.R
+# HPC/shuffled_partner_fidelity.R
+
+### Description
+The script is compatible to be run on the HPC. It calculated the partner fidelity of the nodes in the network across layers, using jaccard and unifrac. 
+
+### Input
+`<network-identifications>_edge_list.csv`: Files containing a shuffled network in edge list format. One for each farm.
+
+_**net_id**_: A numeric argument given when calling the script (via HPC job), representing the multilayer network to be modulated.
+
+### Output
+`fidelity_shuff_farm_30.csv`: contains the partner fidality results using Jaccard
+
+`uniFrec_shuff_farm_30.csv.csv`: contains the partner fidality results using UniFrac
+
+*** 
+
+# 9.node_level_analysis.R
 
 ### Description
 This script includes analysis of clustering coefficients and partner fidelity of each ASV in the network
@@ -208,6 +225,7 @@ This script includes analysis of clustering coefficients and partner fidelity of
 `local_output/fitted_asvs_phylo_tree.rds`: A file containing the r object with the phylogenetic tree used in the UniFrac analysis.
 
 ***
+
 # HPC/modularity_analysis_pf_shuffled.r
 
 ### Description
@@ -237,7 +255,7 @@ _**net_id**_: A numeric argument given when calling the script (via HPC job), re
 
 ***
 
-# 10.modularity_analysis_shuffled.R
+# 11.modularity_analysis_shuffled.R
 
 ## Description
 
@@ -253,7 +271,7 @@ This script reads the results of the modularity analysis that was done on the sh
 
 ***
 
-# 11.cow_genetic_net.r
+# 12.cow_genetic_net.r
 
 ### Description
 This script is necessary for the cows' genetic similarity analysis. 
@@ -271,7 +289,7 @@ It is preparing the list of cows to be included in the analysis (cows that has b
 
 ***
 
-# 12.different_filtration_levels_analysis.R
+# 13.different_filtration_levels_analysis.R
 
 ### Description
 This script includes exploratory analysis in different filtration levels: 20%, 10%, 5%.
