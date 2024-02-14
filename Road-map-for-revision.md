@@ -1,3 +1,4 @@
+<!--
 ### Cow level
 
 **H1:** These processes generate non-random co-occurrence
@@ -6,18 +7,28 @@
 **Analysis**: For each observed link, calculate the number of times it appears in shuffled networks. From that calculate the significance of its non-random appearance.
 
 **Output**: For each farm, a histogram with the p-values.
-
+-->
 
 ### Farm level
-**H2**: because co-occurrence also results from microbial interactions and dependency (for example via cross-feeding or metabolite sharing), clusters of microbes that co-occur with other microbes... #TODO should emerge
+**H1**: because co-occurrence also results from microbial interactions and dependency (for example via cross-feeding or metabolite sharing), clusters of microbes that co-occur with other microbes should emerge.
 
-**P2**: We predict that within each farm, such mesoscale group structure will be different from group structures obtained when microbes are randomly distributed across cows.
+<!--
+**P1**: We predict that within each farm, such mesoscale group structure will be different from group structures obtained when microbes are randomly distributed across cows.
+-->
 
-**Analysis**: SBM on each observed farm network. SBM on the shuffled networks.
+**P1** The NMI between SBM groups will be high between farms, because the same microbes depend on each other in the same way at different farms. The NMI should be correlated with Jaccard across farms; that is, farms that dshare microbes will also share the way in which those microbes are distributed across groups.
 
+**Analysis**: 
+1. SBM on each observed farm network 
+2. NMI on all microbes
+3. NMI on overlapping microbes between farms
+4. Mantel Jaccard vs NMI
+
+<!--
 **Output** 1: Number of groups in each farm *should be more than 1*
 **Output** 2: Histogram of number of groups of the shuffled networks + a vertical line for the observed number.
 Output 3 (maybe): NMI between the observed grouping and each of the 500 networks (total 500 comparisons per farm).
+-->
 
 
 **H3+P3**: The overall structure of each network will be different than random.
