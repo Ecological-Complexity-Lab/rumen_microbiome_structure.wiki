@@ -1,3 +1,7 @@
+# Story
+
+Non-random transitivity indicates that microbes tend to form local interactions more than expected if they were radomly distirbuted across cows. In turn, local clustering can lead to emergence of groups, in which microbes interacting with microbes who themsleves interact with similar microbes. Because microbes tend to conserve interaction parters across farms, the compositino of these groups should be similar across farms when compared to random placement of microbes in those groups. High and non-random NMI between groups of different farms indicates that similar processes operate in different farms, generating the patterns we see. So, despite overall different structures between networks, the emergeing groups are similar. However, we can also view this system as a metacommunity using partner fidelity, which is an indication to how similar coocurrence links are between farms. When we do so, we find that in general, each farm tends to cluster in its own module. This indicates that processes that operate at local level contribute to structure more than the partner fidelity. However, when these local network emerge they are gioverned by similar rules (SBM).
+
 <!--
 ### Cow level
 
@@ -8,6 +12,11 @@
 
 **Output**: For each farm, a histogram with the p-values.
 -->
+
+
+#
+
+
 
 ### Farm level
 **H1**: because co-occurrence also results from microbial interactions and dependency (for example via cross-feeding or metabolite sharing), clusters of microbes that co-occur with other microbes should emerge.
