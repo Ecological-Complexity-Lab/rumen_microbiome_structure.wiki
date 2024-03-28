@@ -3,7 +3,7 @@ here will be described the data available and its format and metadata.
 
 # Raw Data
 
-The raw data was extracted from a paper published by Wallace at al at 2019 (DOI: [10.1126/sciadv.aav8391](/https://www.science.org/doi/10.1126/sciadv.aav8391)), to be reprocessed in this project. 
+The raw data was extracted from a paper published by Wallace at al at 2019 (DOI: [10.1126/sciadv.aav8391] (https://www.science.org/doi/10.1126/sciadv.aav8391)), to be reprocessed in this project. 
 The relevant files:
 
 <br/>
