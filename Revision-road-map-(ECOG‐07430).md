@@ -23,7 +23,7 @@ https://link.springer.com/article/10.1556/ComEc.11.2010.1.14 
 
 line 44-45: "local" and "proximity" should be defined better, especially if we speak about microbes. If there is metabolic coupling between two microbes, what is proximity? How long is it?   
 
-- Define #TODO 
+- [ ] Define #TODO 
 
 line 47: I am not sure that the spatial scale of physical filtering is neccessarily much larger than the scale of competition. Can you justify this?   
 
