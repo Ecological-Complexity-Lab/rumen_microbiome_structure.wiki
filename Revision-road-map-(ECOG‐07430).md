@@ -12,7 +12,7 @@ This paper presents an interesting, multilayer co-occurrence network analysis fo
   
 lines 37-38: these three components of "community membership" are much older in the ecological literature, dating back to the mid-seventies, please check, for example, this classical piece of work:   
 https://www.degruyter.com/document/doi/10.1515/9781400857081.297/pdf?licenseType=restricted   
-- [ ] We have  aded this paper to the citations
+- [X] We have  aded this paper to the citations
 
 
 line 43: You may have co-occurrence without any interaction. For example, f there is a strong abiotic factor in the environment (e.g. iron, salt), organisms preferring it may co-exist without any interaction. The signatue of this in network terms is a large clique (if we speak about positive associations).   
