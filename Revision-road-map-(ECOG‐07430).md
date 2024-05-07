@@ -19,18 +19,18 @@ line 43: You may have co-occurrence without any interaction. For example, f ther
 For an example for higher organisms, an excellent study:   
 https://link.springer.com/article/10.1556/ComEc.11.2010.1.14   
 
-- [ ] Yes, this is true. We have rewritten this paragraph and cited this paper. #TODO  
+- [X] Yes, this is true. We have rewritten this paragraph and cited this paper. 
 
 line 44-45: "local" and "proximity" should be defined better, especially if we speak about microbes. If there is metabolic coupling between two microbes, what is proximity? How long is it?   
 
-- [ ] Define #TODO 
+- [X] Define
 
 line 47: I am not sure that the spatial scale of physical filtering is neccessarily much larger than the scale of competition. Can you justify this?   
 
-- [ ] We have rewritten this paragraph, considering this comment #TODO 
+- [X] We have rewritten this paragraph, considering this comment
   
 line 57: complex relative to what?  It is too easy to say that everything is just complex.   
-- [ ] We removed these words #TODO
+- [X] We removed these words
 
 line 67: the "core" may not only be a function of dominance or frequency, see this paper for quantifying "surprising hubs" in similar networks:   
 https://www.nature.com/articles/srep15920   
