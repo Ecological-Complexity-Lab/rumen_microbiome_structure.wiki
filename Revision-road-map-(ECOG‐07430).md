@@ -17,70 +17,70 @@ https://www.degruyter.com/document/doi/10.1515/9781400857081.297/pdf?licenseType
 
 line 43: You may have co-occurrence without any interaction. For example, f there is a strong abiotic factor in the environment (e.g. iron, salt), organisms preferring it may co-exist without any interaction. The signatue of this in network terms is a large clique (if we speak about positive associations).   
 For an example for higher organisms, an excellent study:   
-https://link.springer.com/article/10.1556/ComEc.11.2010.1.14   
+https://link.springer.com/article/10.1556/ComEc.11.2010.1.14  
 
-- [X] Yes, this is true. We have rewritten this paragraph and cited this paper. 
+- [X] Yes, this is true. We have rewritten this paragraph and cited this paper. #lines  [^1]
 
 line 44-45: "local" and "proximity" should be defined better, especially if we speak about microbes. If there is metabolic coupling between two microbes, what is proximity? How long is it?   
 
-- [X] Define
+- [X] Yes, this may be confusing because competition sometimes may not require proximity. While rewriting this paragraph, we omitted this sentence to avoid confusion.
 
 line 47: I am not sure that the spatial scale of physical filtering is neccessarily much larger than the scale of competition. Can you justify this?   
 
-- [X] We have rewritten this paragraph, considering this comment
+- [X] We have rewritten this paragraph, considering this comment #lines [^1]
   
 line 57: complex relative to what?  It is too easy to say that everything is just complex.   
-- [X] We removed these words
+- [X] We agree, and removed these words
 
 line 67: the "core" may not only be a function of dominance or frequency, see this paper for quantifying "surprising hubs" in similar networks:   
 https://www.nature.com/articles/srep15920   
 
-- [ ] This is true, but we cannot consider this in our system. We included this idea in the discussion #TODO 
+- [x] This is very true, and also relates to the concept of keystone species. But we cannot consider this in our system. We included this idea and the citation in the discussion #lines [^2]
 
 In general, the discussion on interaction types (i.e. metabolic, symbiotic etc...) and especially the signs (e.g. negative) and sign combinations (e.g. minus-minus) should be more elaborated. These are crucial for undertanding how are co-occurences and interactions really related to each other.   
 
-- [ ] Add a few sentences to the introduction #TODO 
+- [x] We added this discussion in #lines, including a reference to a review. [^1]
   
 line 72-73: Co-occurrence is always direct, I guess. Statistically it is detected between nodes i and j. Whether the real interaction between them, resulting in the statistical co-occurrence, is direct or indirect is another issue. Please clarify this.   
-  - [ ] By 'indirect' we regard the processes that generate cooccurrence or those that emanate from them. We have reworded this sentence #TODO 
+  - [x] By 'indirect' we mean indirect network effects. We have rewritten this #lines  [^3]
 
 H1 makes only sense with positive co-occurrences. Please clarify this. Negative associations are not transitive, instead, they lead to positive associations in two steps (i - j - k).   
-- [ ] Yes, this is true we have calrified this #TODO 
+- [x] Yes, this is true for transitivity and for the rest of the hypothesis we tested. We have clarified this #lines [^4]. 
   
 like 119-120: I am sure about the cows, but is it for sure abut the microbes, too?   
-  - [ ] Yes, this is true also for the microbes in this system because they are bound to the cow rumen.
+  - [x] Yes, this is true also for the microbes in this system because they are bound to the cow rumen.
   
 line 167: again, please make it clear that you speak about positive co-occurrences.   
-- [ ] We have clarified this here too #TODO 
+- [x] We have clarified this again #lines [^5] 
 
 Figure 2 may be related to the total number of microbe individuals per species (abundance)? The real signal would be a wide-spread yet not very abundant microbe.   
-- [ ] The figure presents the occurrence (disregarding abundances). The claim may be true, but we are not able to test it, even if we used reads (reads are not a good measure of absolute abundance). We have added the following sentence to the legend: In this study occurrence does not consider microbe abundance. #TODO 
+- [x] The figure presents the occurrence (disregarding abundances). The claim may be true, but we are not able to test it, even if we used reads (reads are not a good measure of absolute abundance). We have added the following sentence to the legend: "occurrence does not consider microbe abundance".
   
 line 331-333: this is unclear to me, can you please clarify? This may depend on the similarity of the regional species pool that, I assume, is not very different.  
 
-- Yes, there is a dependency on the regional pool (i.e., union of microbes across farms). The fact that there are shared microbes between farms is beneficial for this hypothesis.  Here is an elaborated explanation of the hypothesis: Lets take an extreme scenario in which the processes that determine co-occurrence are the same in all farms. In that case, microbes are expected to co-occur with the same partners in all farms. The interlayer links will connect microbes across all farms effectively creating a network that is highly connected within and between farms. In the other extreme scenario, the processes that determine cooccurrence are very different between farms. In that case, microbes will co-occur with the same partners in different farms to a very low extent. In that scenario the multilayer network will be highly connected within farms and hardly at all between farms. The modularity (i.e., clustering) algorithm will pick up such scenarios. In the first scenario there will be no obvious separation of farms to clusters because random walks will be performed equaliy between and within farms. In the latter scenario, random walks will tend to concentrate on the dense areas (in the farms), and hardly move between farms, creating a clustered network in which farms are separated to clusters.
+- Yes, there is a dependency on the regional pool (i.e., union of microbes across farms). The fact that there are shared microbes between farms is beneficial for this hypothesis.  Here is an elaborated explanation of the hypothesis: Lets take an extreme scenario in which the processes that determine co-occurrence are the same in all farms. In that case, microbes are expected to co-occur with the same partners in all farms. The interlayer links will connect microbes across all farms effectively creating a network that is highly connected within and between farms. In the other extreme scenario, the processes that determine cooccurrence are very different between farms. In that case, microbes will co-occur with the same partners in different farms to a very low extent. In that scenario the multilayer network will be highly connected within farms and hardly at all between farms. The modularity (i.e., clustering) algorithm will pick up such scenarios. In the first scenario there will be no obvious separation of farms to clusters because random walks will be performed equally between and within farms. In the latter scenario, random walks will tend to concentrate on the dense areas (in the farms), and hardly move between farms, creating a clustered network in which farms are separated to clusters.
 
 The multilayer approach sounds very good but it would be more logical to me if applied to classical interactions (local rules causing modules, yes). For co-occurrence, as it was argued, proximity is important, generating a strong modularity signal, right? 
-- [ ]  Following the explanation above, the multilayer approach is necessary to test this hypothesis. Generating a network based solely on cooccurrence across farms will wipe out the farms from the network impeding testing this hypothesis. We emphasize this point #TODO
+- [x]  Following the explanation to the previous comment, the multilayer approach is necessary to test this hypothesis. Generating a network based solely on cooccurrence across farms will wipe out the farms from the network impeding testing this hypothesis. We emphasize this point in #lines [^6]
    
   
-It is a pity that the two clusters of cows (Holstein vs red) also receive different diet. I guess many differences are more because of the diet and not because of genetics, but we cnnot see this.   
+It is a pity that the two clusters of cows (Holstein vs red) also receive different diet. I guess many differences are more because of the diet and not because of genetics, but we cannot see this.   
   - [ ] We agree, it is a disadvantage. However, the diets are equal in their nutrients. <span style="background:#fff88f">Consult Itzik</span>
   
 line 397: (Saravia et al. 2022)   
-- [ ] We fixed this #TODO
+- [x] We fixed this.
   
 line 404-405: yes, stool analysis could be different but also different segments of the digestive tract. There is a huge variability along the oral cavity - stool axis.   
- - [ ] True, we added this comment to the sentence #TODO 
+ - [x] True, we added this comment to the sentence #lines [^7]
   
 Back to negative associations. I think thee are technically harder to handle but might be even more informative. Positive associations can rise easily (e.g. a microelement patch in the environment), while negative ones are really informative and, probably infer real interactions more often. Line 142 mentions negative associations but this remains undiscussed.   
-- [ ] We agree, yet these are not the focus of this study and require other hypotheses than those we have posed. Nevertheless they do require at least some discussion as suggested, and we added this to the discussion. #TODO 
+- [x] We agree, yet these are not the focus of this study and require a different set of hypotheses than those we have posed. We clarify this in #lines [^4]. Nevertheless they do require at least some discussion as suggested, and we added this to the discussion. #lines [^8]
   
 The "gas emission mitiation" line of thinking appears first in the abstract and second (and last time) at the very end. I think it can be omitted: this idea is not really elaborated and also not really needed for this paper. It is a possible perspective but there are many other potential applications. If it remains there, the Reader has million of questions to answer. For example, a much better analysis of the diet - microbes - co-occurrence - system dynamics - gas emission chain of factors.   
-  - [ ] Yes, we agree. Wer have removed this #TODO 
+  - [x] Yes, we agree. We have removed the "gas emission" part of the sentence.
 
 As a general comment, the Authors adopt too easily the ecological concepts from higher organisms to microbes, I think. Ineractions (if thee are real interactions) may be mch more like ad hoc and transitory, the orgnisms have flexible genetic and metabolic systems and they are driven much more by abiotic graidents/signals - in case of microorganisms. I think this could be discussed, even in a table with similarities and dissimilarities between eukaryotes and prokaryotes. Maybe in a next paper.   
-- [ ] Yes, we agree. We now mention this in the introduction and discussion #TODO 
+- [x] We considered this comment by modifying the introduction and discussion. In the introduction, we elaborate more on the nature of microbe interactions #lines^1 . In the discussion, incorporate this comment and add to the future directions the fact that due to the flexible nature of interactions, studies in changing environments will be particularly useful. #lines ^11. As the study does not focus on macroorganisms such a table is indeed for a next paper...
 
 
 # Reviewer: 2   
@@ -94,7 +94,7 @@ I found the study to be engaging and well-written with thoughtful analyses. I re
 ## Major comments   
 I would argue a uni-modular pattern observed in samples from 7 farms in four European countries is hardly global. I agree the spatial scale is more than regional. Maybe continental? 
 
-- [ ] Indeed, this is true. There is a problem with the terminology. By global we did not mean earth-scale, but simply the opposite of non-local. This terminology is confusing, and we therefore changed it to non-local. #TODO 
+- [x] Indeed, this is true. There is a problem with the terminology. By global we did not mean earth-scale, but simply the opposite of non-local. This terminology is confusing, and we therefore changed it to regional. We first define this in the introduction, when presenting H3 #lines and again in #lines [^9]. We also write it in Figure 1.  We changed the result subtitle of H5 to: "Meta-co-occurrence network analysis shows signatures of regional processes". We changed global in the title of the paper to regional.
 
 What processes may lead to high transitivity may depend on the underlying biology, such as the functional guilds, in the case of microbes, dictated by metabolism and cross-feeding. I am curious about the node identity. One alternative to experimental characterization would be perform the same analysis at the family or phylum level instead of ASVs. I wonder whether the detected transitivity at the ASVs level may result, either from the cross-feeding interdependency between taxa belonging to different functional families, or from the neutral competition between taxa belonging to the same functional families. 
 
@@ -112,14 +112,14 @@ Another network properties besides clustering coefficient is network motifs, whe
 ## Minor comments   
 Line 74. Why would the authors expect non-transitive signature in a co-occurrence network? If stochastic dynamics governs communtiy assembly, for instance, in the case of catipillar gut microbiome [Hammer et al 2017. 10.1073/pnas.1707186114], I would expect no transitivity in the co-occurrence netwroks of such system. Could the authors provide the rationale of this hypothesis?   
 
-- [ ]  We agree that under stochastic processes transitivity is not expected. This statement does not contradict the hypothesis. In light of this and other comments we rewrote this paragraph to better explain our hypothesis.
+- [x]  We agree that under stochastic processes transitivity is not expected. This statement does not contradict the hypothesis but reinforces it. That is, under stochasticity whereby microbes randomly occur in cows we do not expect transitivity (in the sense of triangle closure in networks). In contrast, under non-stochastic conditions co-occurrence should emerge. This is exactly the pattern that we see (pie charts in Fig 2A), because our null model was a stochastic process in which we randomly distributed microbes in cows. We rewrote these sentences (see #lines ^13) We also mention this interpretation and cite Hammer et al 2017 in the discussion #lines ^12
 
 Line 77-81. A rock-paper-scissor dynamics in a competitive network (a directed graph) is often considered as nontransitivity. This is different the definition of transitivity in co-occurrence graphs. Maybe use another example?   
 
-- [ ] Yes, the terminology is similar. We used another example when rewriting the hypothesis.
+- [x] Yes, the terminology is similar so this is indeed confusing; we removed the sentence.
 
-Line 92-93 on H3. What processes do the author refer to? Ecological processes? Community processes?   
-- [ ] We added examples for processes.
+Line 92-93 on H3. What processes do the author refer to? Ecological processes? Community processes?
+- [x] We referred to biotic and abiotic factors that determine co-occurrence. We now added this (see #lines [^10] ).
 
 How similar are the rumen communities within and between farms? The max Jaccard similarity  between two farms is ~0.6 according to FigS5. I wonder if this is driven by high variation between farm or high similarity between farms. It would be informative to see the JDs between cows within a farm   
 
@@ -128,7 +128,7 @@ How similar are the rumen communities within and between farms? The max Jaccard 
 
 Line 141-143. If I understand correctly, positive and negative cooccurrence links are represented the same (value 1). Is it the case? If so, are the link properties similar? Does accounting for only positive links alter the findings?   
 
-- [ ] We only used positive interactions. We now specify so #TODO 
+- [x] We only used positive interactions. We now emphasize this in #lines^4 and #lines ^5.
 
 Line 148-149. Not sure I understand this rationale. How is this probability calculated? Is it the ASV prevalence in a farm (number of cows with this microbe divided by the number of cows in the same farm)?  
 
@@ -136,7 +136,7 @@ Line 148-149. Not sure I understand this rationale. How is this probability calc
 
 Line 159-166. Is the randomized network sampling the microbes with or without replacement?   
 
-- [ ] Without replacement. That is, a microbe can be selected and placed in a cow only once. We now specify that #TODO 
+- [ ] Without replacement. That is, a microbe can be selected and placed in a cow only once. We now specify that #TODO #Geut 
 
 Line 173-175. Can the provide the degree distribution for each farm network and describe the fraction of ASVs kept for CC analysis?   
 
@@ -148,12 +148,12 @@ Line 295. Does "Bacteroidetes (52.7%)" mean 52.7% of 946 microbes? 
 
 Line 301. The between-family Jaccard distance is an average metric. How different are the communities between cows within a farm versus between cows from different farm?   
 
-- [ ] We performed this analysis in response to minor comment number 4, above.
+- [ ] We performed this analysis in response to minor comment number 4, above. #TODO #Geut 
 
 
 Fig3. What's the sample size for each pie? What is the null expectation that the significance is comapred against? The pie chart 
 
-- [ ] We added the sample size for each pie in the figure. The null expectation is explained in the Methods section "Calculating significance using z-scores"
+- [ ] We added the sample size for each pie in the figure. #Geut The null expectation is explained in the Methods section "Calculating significance using z-scores"
 
 
 Fig3B. Are the farms ordered according to something?   
@@ -162,7 +162,7 @@ Fig3B. Are the farms ordered according to something? 
 
 Fig4D. What are the empty cells? 
 
-- [ ] Empty cells indicate that no module contained a given amount of farms. We added this to the figure caption. #TODO 
+- [x] Empty cells indicate that no module contained a given amount of farms. We added this to the figure caption. 
 
 FigS2. What is NA? What's the number of ASVs in each farm?  
 
@@ -178,7 +178,7 @@ FigS4. Sample size? 
 
 FigS5. I am not sure how this is calculated. Are the data from different cows from the same farm stacked? Or is the the mean distance between cows from two different farms?   
 
-- In this figure the data are aggregated across cows within each farm. However, in response to minor comment 4, we added an analysis within a farm (see that response)
+- In this figure the data are aggregated across cows within each farm. However, in response to minor comment 4, we added an analysis within a farm (see that response).
 
 Fig S6. Which network properties are included in the PCA? CC, groups? How much variation is explained by PC1 and PC2?
 
