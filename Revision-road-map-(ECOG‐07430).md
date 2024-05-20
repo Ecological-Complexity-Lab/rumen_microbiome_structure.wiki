@@ -98,11 +98,11 @@ I would argue a uni-modular pattern observed in samples from 7 farms in four Eur
 
 What processes may lead to high transitivity may depend on the underlying biology, such as the functional guilds, in the case of microbes, dictated by metabolism and cross-feeding. I am curious about the node identity. One alternative to experimental characterization would be perform the same analysis at the family or phylum level instead of ASVs. I wonder whether the detected transitivity at the ASVs level may result, either from the cross-feeding interdependency between taxa belonging to different functional families, or from the neutral competition between taxa belonging to the same functional families. 
 
-- [ ] We performed this analysis and... #TODO #Geut
+- [ ] We performed this analysis and... #TODO **#Geut: Analyze transitivity using families.**
 
 What is the detection threshold for the presence/absence of a microbe in cows? Does including only abundant microbes (>0.1%, >1% or > 5%) change the scale at which network signatures is detected?   
 
-- [ ] We need to perform this analysis #TODO #Geut 
+- [ ] We need to perform this analysis #TODO **#Geut: Do a correlation between the average relative read of an ASV ans its prevalence.**
 
 Another network properties besides clustering coefficient is network motifs, where fully linked motifs directly imply the trio co-occurrence [Milo et al 2002 10.1126/science.298.5594.824]. It's been shown the trophic networks exhibit matching network pattern between local and regional scales in terms of motifs [Baiser et al 2015 10.1111/oik.02532]. I am not aware of motif analysis in co-occurrence networks and this dataset seems to be well suited.   
 
@@ -123,7 +123,7 @@ Line 92-93 on H3. What processes do the author refer to? Ecological processes? C
 
 How similar are the rumen communities within and between farms? The max Jaccard similarity  between two farms is ~0.6 according to FigS5. I wonder if this is driven by high variation between farm or high similarity between farms. It would be informative to see the JDs between cows within a farm   
 
-- [ ] We have calculated the Jaccard index within a farm and present the results in... #TODO #Geut 
+- [ ] We have calculated the Jaccard index within a farm and present the results in... #TODO **#Geut: Do Jaccard between cows within a farm. Plot 7 panels with Jaccard distributions**
 
 
 Line 141-143. If I understand correctly, positive and negative cooccurrence links are represented the same (value 1). Is it the case? If so, are the link properties similar? Does accounting for only positive links alter the findings?   
