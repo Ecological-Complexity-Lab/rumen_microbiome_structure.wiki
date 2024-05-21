@@ -65,7 +65,8 @@ The multilayer approach sounds very good but it would be more logical to me if a
    
   
 It is a pity that the two clusters of cows (Holstein vs red) also receive different diet. I guess many differences are more because of the diet and not because of genetics, but we cannot see this.   
-  - [ ] We agree, it is a disadvantage. However, the diets are equal in their nutrients. <span style="background:#fff88f">Consult Itzik</span>
+  - [x] We agree that it would be extremely beneficial to differentiate between the two factors. We also acknowledge that it is unfortunate the two clusters of cows (Holstein vs. Red) receive different diets in the study by Wallace et al. We suspect that many of the observed differences are likely due to diet rather than genetics, but we are unable to distinguish between these factors within our current dataset. However, in the context of our study, the outcome regarding the network structure across scales holds regardless.
+
   
 line 397: (Saravia et al. 2022)   
 - [x] We fixed this.
