@@ -103,7 +103,7 @@ What processes may lead to high transitivity may depend on the underlying biolog
 
 What is the detection threshold for the presence/absence of a microbe in cows? Does including only abundant microbes (>0.1%, >1% or > 5%) change the scale at which network signatures is detected?   
 
-- [ ] We need to perform this analysis #TODO **#Geut: Do a correlation between the average relative read of an ASV ans its prevalence.**
+- [ ] We need to perform this analysis #TODO **#Geut: Do a correlation between the average relative read of an ASV ans its prevalence.** Geut: done - the correlation is really significant (p < 2.2e-16), but not really strong (cor = 0.23)
 
 Another network properties besides clustering coefficient is network motifs, where fully linked motifs directly imply the trio co-occurrence [Milo et al 2002 10.1126/science.298.5594.824]. It's been shown the trophic networks exhibit matching network pattern between local and regional scales in terms of motifs [Baiser et al 2015 10.1111/oik.02532]. I am not aware of motif analysis in co-occurrence networks and this dataset seems to be well suited.   
 
