@@ -141,25 +141,25 @@ Line 159-166. Is the randomized network sampling the microbes with or without re
 
 Line 173-175. Can the provide the degree distribution for each farm network and describe the fraction of ASVs kept for CC analysis?   
 
-- [ ] Yes, we provide it now #TODO #Geut 
+- [ ] Yes, we provide it now #TODO #Geut: the figure with degree distribution is in the dropbox folder. about the fraction left after filtering, it is between 82.5% and 99.8% in different farms. how should we report it? in the figures (maybe in a floating label?)? the figure legend or in the body of the text?
 
 Line 295. Does "Bacteroidetes (52.7%)" mean 52.7% of 946 microbes?  
 
-- [ ] Yes, it means  52.7% of 946 microbes #Geut 
+- [ ] Yes, it means  52.7% of 946 microbes #Geut: not precisely - it is 52.7% out of 939 (7 ASVs have NA phylum and where dropped). they are 52.3% out of 946 microbes. same with the other phylum and the family level. family-level analysis dropped 102 NA nodes.
 
 Line 301. The between-family Jaccard distance is an average metric. How different are the communities between cows within a farm versus between cows from different farm?   
 
-- [ ] We performed this analysis in response to minor comment number 4, above. #TODO #Geut 
+- [ ] We performed this analysis in response to minor comment number 4, above. #TODO #Geut: the jaccard distance in the analysis he mentioned is not between families or cows but between farms. also we didn't check between *cows* from different farms, only farms as a whole. I can run a jaccard between every pair of cows (same farm or not) and do the comparison.
 
 
 Fig3. What's the sample size for each pie? What is the null expectation that the significance is comapred against? The pie chart 
 
-- [ ] We added the sample size for each pie in the figure. #Geut The null expectation is explained in the Methods section "Calculating significance using z-scores"
+- [ ] We added the sample size for each pie in the figure. The null expectation is explained in the Methods section "Calculating significance using z-scores". #Geut: should I add "n" to each of the 9 pies in the figure? it will look weird. or add to the figure legend?
 
 
 Fig3B. Are the farms ordered according to something?   
 
-- [ ] #Geut 
+- [ ] #Geut: clustering using hclust default algorthm (“complete” according to pheatmap)
 
 Fig4D. What are the empty cells? 
 
@@ -167,7 +167,7 @@ Fig4D. What are the empty cells? 
 
 FigS2. What is NA? What's the number of ASVs in each farm?  
 
-- [ ] #Geut 
+- [ ] #Geut: NA are ASVs without a phylum classification. we can remove that group if its preferd. The number of asvs in each farm is in Table 1.
 
 FigS3A. It seems there are two peaks (~150 and ~350). Are these cows from distinct farms or spread out evenly across farms?   
 
