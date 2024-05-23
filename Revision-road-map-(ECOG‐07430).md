@@ -124,7 +124,7 @@ Line 92-93 on H3. What processes do the author refer to? Ecological processes? C
 
 How similar are the rumen communities within and between farms? The max Jaccard similarity  between two farms is ~0.6 according to FigS5. I wonder if this is driven by high variation between farm or high similarity between farms. It would be informative to see the JDs between cows within a farm   
 
-- [ ] We have calculated the Jaccard index within a farm and present the results in... #TODO **#Geut: Do Jaccard between cows within a farm. Plot 7 panels with Jaccard distributions**
+- [ ] We have calculated the Jaccard index within a farm and present the results in... #TODO **#Geut: Do Jaccard between cows within a farm. Plot 7 panels with Jaccard distributions - done, waiting for your opinion**
 
 
 Line 141-143. If I understand correctly, positive and negative cooccurrence links are represented the same (value 1). Is it the case? If so, are the link properties similar? Does accounting for only positive links alter the findings?   
@@ -137,7 +137,7 @@ Line 148-149. Not sure I understand this rationale. How is this probability calc
 
 Line 159-166. Is the randomized network sampling the microbes with or without replacement?   
 
-- [ ] Without replacement. That is, a microbe can be selected and placed in a cow only once. We now specify that #TODO #Geut 
+- [ ] Without replacement. That is, a microbe can be selected and placed in a cow only once. We now specify that #TODO #Geut: It is not a simple sampling from an array so Im not sure if this is a yes or a no but, the shuffling of the cow x ASV matrices fixes the fill and the degree if the cows (but not the degree of the ASVs). I would call it a "without replacement". 
 
 Line 173-175. Can the provide the degree distribution for each farm network and describe the fraction of ASVs kept for CC analysis?   
 
