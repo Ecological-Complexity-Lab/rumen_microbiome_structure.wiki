@@ -133,7 +133,7 @@ Line 141-143. If I understand correctly, positive and negative cooccurrence link
 
 Line 148-149. Not sure I understand this rationale. How is this probability calculated? Is it the ASV prevalence in a farm (number of cows with this microbe divided by the number of cows in the same farm)?  
 
-- [ ] We now present the calculation of the probability #TODO #Geut 
+- [ ] We now present the calculation of the probability #TODO #Geut: the calculation is dont in the R package and the formula is presented in  [this paper](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1466-8238.2012.00789.x). should we copy paste the formula or give a reference to the paper? 
 
 Line 159-166. Is the randomized network sampling the microbes with or without replacement?   
 
