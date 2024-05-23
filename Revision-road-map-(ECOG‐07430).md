@@ -175,7 +175,7 @@ FigS3A. It seems there are two peaks (~150 and ~350). Are these cows from distin
 
 FigS4. Sample size?   
 
-- [ ] #Geut 
+- [ ] #Geut: the sample size is the number of cows in each farm, in Table 1. should i add it in the figure as well?
 
 FigS5. I am not sure how this is calculated. Are the data from different cows from the same farm stacked? Or is the the mean distance between cows from two different farms?   
 
