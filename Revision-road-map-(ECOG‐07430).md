@@ -170,7 +170,7 @@ FigS2. What is NA? What's the number of ASVs in each farm? 
 
 FigS3A. It seems there are two peaks (~150 and ~350). Are these cows from distinct farms or spread out evenly across farms?   
 
-- [ ] #Geut: some farms are spread but some stay in a specific range. i added a figure for it in the dropbox folder (SI_ASV_cow_richness_per_farm.pdf)
+- [x] These belong to different farms. The distribution of ASVs in cows is shown in Fig. S5.
 
 FigS4. Sample size?   
 
