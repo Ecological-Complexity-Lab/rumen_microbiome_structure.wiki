@@ -103,7 +103,7 @@ What processes may lead to high transitivity may depend on the underlying biolog
 
 What is the detection threshold for the presence/absence of a microbe in cows? Does including only abundant microbes (>0.1%, >1% or > 5%) change the scale at which network signatures is detected?   
 
-- [ ] We need to perform this analysis #TODO **#Geut: Do a correlation between the average relative read of an ASV ans its prevalence.** Geut: done - the spearman correlation is really significant (p < 2.2e-16, cor = 0.416)
+- [x] The detection threshold of each ASV is 0.1% (averaged relative number of reads across cows). While addressing this comment, we checked if we could increase this threshold. However, filtering according to reads and according to occurrence leaves us with very few microbes (less than 200). Because in this paper we focus on occurrence, we did not redo the analysis using the reads threshold.
 
 Another network properties besides clustering coefficient is network motifs, where fully linked motifs directly imply the trio co-occurrence [Milo et al 2002 10.1126/science.298.5594.824]. It's been shown the trophic networks exhibit matching network pattern between local and regional scales in terms of motifs [Baiser et al 2015 10.1111/oik.02532]. I am not aware of motif analysis in co-occurrence networks and this dataset seems to be well suited.   
 
@@ -124,8 +124,7 @@ Line 92-93 on H3. What processes do the author refer to? Ecological processes? C
 
 How similar are the rumen communities within and between farms? The max Jaccard similarity  between two farms is ~0.6 according to FigS5. I wonder if this is driven by high variation between farm or high similarity between farms. It would be informative to see the JDs between cows within a farm   
 
-- [ ] We have calculated the Jaccard index within a farm and present the results in... #TODO **#Geut: Do Jaccard between cows within a farm. Plot 7 panels with Jaccard distributions - done, waiting for your opinion**
-
+- [x] This is indeed a good idea. We have calculated the Jaccard index within a farm and present the results in the new Figure S5, which we mention in the text (#lines^).
 
 Line 141-143. If I understand correctly, positive and negative cooccurrence links are represented the same (value 1). Is it the case? If so, are the link properties similar? Does accounting for only positive links alter the findings?   
 
@@ -133,19 +132,19 @@ Line 141-143. If I understand correctly, positive and negative cooccurrence link
 
 Line 148-149. Not sure I understand this rationale. How is this probability calculated? Is it the ASV prevalence in a farm (number of cows with this microbe divided by the number of cows in the same farm)?  
 
-- [ ] We now present the calculation of the probability #TODO #Geut: the calculation is dont in the R package and the formula is presented in  [this paper](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1466-8238.2012.00789.x). should we copy paste the formula or give a reference to the paper? 
+- [x] The formula is presented in https://onlinelibrary.wiley.com/doi/full/10.1111/j.1466-8238.2012.00789.x. Explaining the full formula is beyond the scope. Therefore, we provide a brief explanation of the probabilistic model and reference the paper. #lines
 
 Line 159-166. Is the randomized network sampling the microbes with or without replacement?   
 
-- [ ] Without replacement. That is, a microbe can be selected and placed in a cow only once. We now specify that #TODO #Geut: It is not a simple sampling from an array so Im not sure if this is a yes or a no but, the shuffling of the cow x ASV matrices fixes the fill and the degree if the cows (but not the degree of the ASVs). I would call it a "without replacement". 
+- [x] Without replacement. That is, a microbe can be selected and placed in a cow only once.
 
 Line 173-175. Can the provide the degree distribution for each farm network and describe the fraction of ASVs kept for CC analysis?   
 
-- [ ] Yes, we provide it now #TODO #Geut: the figure with degree distribution is in the dropbox folder. about the fraction left after filtering, it is between 82.5% and 99.8% in different farms. how should we report it? in the figures (maybe in a floating label?)? the figure legend or in the body of the text?
+- [ ] Yes, we provide it now (#lines). We report the fraction of ASVs kept for CC analysis in the figure. #Geut
 
 Line 295. Does "Bacteroidetes (52.7%)" mean 52.7% of 946 microbes?  
 
-- [ ] Yes, it means  52.7% of 946 microbes #Geut: not precisely - it is 52.7% out of 939 (7 ASVs have NA phylum and where dropped). they are 52.3% out of 946 microbes. same with the other phylum and the family level. family-level analysis dropped 102 NA nodes.
+- [x] It is 52.7% out of 939 because 7 ASVs have NA phylum and were dropped (same with the other phyla). The same occurred with the  family level for which 102 ASVs did not have an affiliation. We now specify these details in the text.
 
 Line 301. The between-family Jaccard distance is an average metric. How different are the communities between cows within a farm versus between cows from different farm?   
 
@@ -154,12 +153,12 @@ Line 301. The between-family Jaccard distance is an average metric. How differen
 
 Fig3. What's the sample size for each pie? What is the null expectation that the significance is comapred against? The pie chart 
 
-- [ ] We added the sample size for each pie in the figure. The null expectation is explained in the Methods section "Calculating significance using z-scores". #Geut: should I add "n" to each of the 9 pies in the figure? it will look weird. or add to the figure legend?
+- [ ] We added the sample size for each pie in the figure. The null expectation is explained in the Methods section "Calculating significance using z-scores". **#Geut: add it below the pies.**
 
 
 Fig3B. Are the farms ordered according to something?   
 
-- [ ] #Geut: clustering using hclust default algorthm (“complete” according to pheatmap)
+- [x] They are ordered using the clustering algorithm hclust in R. This helps us visualize which farms are similar in their values. However, this is not an important analytical detail that affects the results as we do not use the clustering for any interpretation.
 
 Fig4D. What are the empty cells? 
 
@@ -167,7 +166,7 @@ Fig4D. What are the empty cells? 
 
 FigS2. What is NA? What's the number of ASVs in each farm?  
 
-- [ ] #Geut: NA are ASVs without a phylum classification. we can remove that group if its preferd. The number of asvs in each farm is in Table 1.
+- [x] NA are ASVs without a phylum classification. The number of asvs in each farm is in Table 1.
 
 FigS3A. It seems there are two peaks (~150 and ~350). Are these cows from distinct farms or spread out evenly across farms?   
 
@@ -175,7 +174,7 @@ FigS3A. It seems there are two peaks (~150 and ~350). Are these cows from distin
 
 FigS4. Sample size?   
 
-- [ ] #Geut: the sample size is the number of cows in each farm, in Table 1. should i add it in the figure as well?
+- [x] The sample size is the number of cows in each farm, in Table 1. We added this to the caption.
 
 FigS5. I am not sure how this is calculated. Are the data from different cows from the same farm stacked? Or is the the mean distance between cows from two different farms?   
 
